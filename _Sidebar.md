@@ -1,6 +1,6 @@
-<img src="splash-table.png" alt="fitnesse-bootstrap-4" width="200"/>
-
----
+<div>
+<img src="/gun88/fitnesse-bootstrap-4/wiki/splash-table.png" alt="fitnesse-bootstrap-4" width="200"/>
+</div>
 
 - [Quick Start](quick-start)
 - [Build](build)
