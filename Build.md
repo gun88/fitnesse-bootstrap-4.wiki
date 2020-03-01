@@ -16,3 +16,5 @@ production build, just add `-Pproduction` at the end of the build command.
 E.g.: `gradlew build -Pproduction` - `mvnw package -Pproduction`
 
 *Note: size of the production build is the outcome of `.scss` and `.map` files deletion.*
+
+<div>.</div>
