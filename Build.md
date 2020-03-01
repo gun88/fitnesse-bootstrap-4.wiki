@@ -5,11 +5,11 @@ Produced build will be a jar named `fitensse-bootstrap-4-1.0.0.jar`, available u
 
 *Note: version number in jar name may changes*
 
-### Gradle
+## Gradle
 Execute `gradle build` (or `gradlew build` for Gradle wrapper)
-### Maven
+## Maven
 Execute `mvn package` (or `mvnw package` for Maven wrapper)
-### Production
+## Production
 A production profile is available for building a lightweight archive. To perform a 
 production build, just add `-Pproduction` at the end of the build command.
 
