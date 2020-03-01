@@ -3,9 +3,8 @@
   - [Gradle](build#gradle)
   - [Maven](build#maven)
   - [Production](build#production)
+  - [File Structure](build#file-structure)
+    - [Standard File Structure](build#starndard-file-structure)
+    - [Production File Structure](build#production-file-structure)
 - [Running Command](running-Command)
 - [Releases](releases)
-----
-- [File Structure](file-structure)
- - [Standard](file-structure#standard)
- - [Production](file-structure#production)
