@@ -2,7 +2,7 @@
 - [Build](build)
   - [Gradle](build#gradle)
   - [Maven](build#maven)
-  - [Production](#production)
+  - [Production](build#production)
 - [Running Command](running-Command)
 - [Releases](releases)
 ----
