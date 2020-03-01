@@ -21,6 +21,6 @@ E.g.: `gradlew build -Pproduction` - `mvnw package -Pproduction`
 ...
 ### Standard File Structure
 ...
-### ProductionFile Structure
+### Production File Structure
 
 
