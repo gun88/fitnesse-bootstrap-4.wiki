@@ -11,5 +11,5 @@
 - [Running Command](running-command)
 - [Releases](releases)
 - [File Structure](file-structure)
-  - [Standard](file-structure#starndard)
+  - [Standard](file-structure#standard)
   - [Production](file-structure#production)
