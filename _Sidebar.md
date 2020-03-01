@@ -1,5 +1,7 @@
 <img src="splash-table.png" alt="fitnesse-bootstrap-4" width="200"/>
 
+---
+
 - [Quick Start](quick-start)
 - [Build](build)
   - [Gradle](build#gradle)
