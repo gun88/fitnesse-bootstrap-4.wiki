@@ -17,4 +17,4 @@ E.g.: `gradlew build -Pproduction` - `mvnw package -Pproduction`
 
 *Note: size of the production build is the outcome of `.scss` and `.map` files deletion.*
 
-<div>.</div>
+<div style="height:500px"></div>
