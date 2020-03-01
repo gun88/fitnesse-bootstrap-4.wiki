@@ -1,6 +1,5 @@
-<div style="border: 1px solid #d1d5da;padding: 5px;display: flex">
-  <img style="margin-left:auto;margin-right:auto" 
-       src="/gun88/fitnesse-bootstrap-4/wiki/splash-table.png" 
+<div class="Box">
+  <img src="/gun88/fitnesse-bootstrap-4/wiki/splash-table.png" 
        alt="fitnesse-bootstrap-4"/>
 </div>
 
