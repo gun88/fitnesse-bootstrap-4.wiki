@@ -1,5 +1,3 @@
-
-### Running Command
 Two configuration are needed to run FitNesse with `fitnesse-bootstrap-4` theme:
 1. The `fitnesse-bootstrap-4-1.0.0.jar` must be available in the java classpath
 2. The theme name (defined via the property with key `Theme`) must be: `bootstrap-4`
