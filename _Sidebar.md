@@ -1,4 +1,4 @@
-<img src="https://repository-images.githubusercontent.com/242984893/51803600-57dc-11ea-894b-eff8d90df99f" alt="drawing" width="200"/>
+<img src="splash-table.png" alt="fitnesse-bootstrap-4" width="200"/>
 
 - [Quick Start](quick-start)
 - [Build](build)
