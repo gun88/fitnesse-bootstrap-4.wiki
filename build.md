@@ -1,4 +1,3 @@
-## Build
 The fitnesse-bootstrap-4 build can be executed via Gradle and Maven. Gradle and Maven 
 wrappers are distributed with code.
 ### Gradle
