@@ -3,7 +3,7 @@
   - [Gradle](build#gradle)
   - [Maven](build#maven)
   - [Production](build#production)
-- [Running Command](running-Command)
+- [Running Command](running-command)
 - [Releases](releases)
 - [File Structure](file-structure)
   - [Standard](file-structure#starndard)
