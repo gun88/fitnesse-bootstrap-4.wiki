@@ -1,0 +1,14 @@
+## Build
+The fitnesse-bootstrap-4 build can be executed via Gradle and Maven. Gradle and Maven 
+wrappers are distributed with code.
+### Gradle
+Execute `gradle build` (or `gradlew build` for Gradle wrapper)
+### Maven
+Execute `mvn package` (or `mvnw package` for Maven wrapper)
+### Production
+A production profile is available for building a lightweight archive. To perform a 
+production build, just add `-Pproduction` at the end of the build command.
+
+E.g.: `gradlew build -Pproduction` - `mvnw package -Pproduction`
+
+*Note: size of the production build is the outcome of `.scss` and `.map` files deletion.*
