@@ -1,14 +1,4 @@
-1. Download release file: [fitnesse-bootstrap-4-1.0.1.jar](https://github.com/gun88/fitnesse-bootstrap-4/releases/download/v1.0.1/fitnesse-bootstrap-4-1.0.1.jar)
-2. Put `fitnesse-bootstrap-4-1.0.1.jar` in the same direcotry of `fitnesse-standalone.jar`
-3. Run the command:
-
-Unix-based systems
-  ```
-  java -DTheme=bootstrap-4 -cp fitnesse-bootstrap-4-1.0.1.jar:fitnesse-standalone.jar fitnesseMain.FitNesseMain
-  ```
-
-Windows
-  ```
-  java -DTheme=bootstrap-4 -cp fitnesse-bootstrap-4-1.0.1.jar;fitnesse-standalone.jar fitnesseMain.FitNesseMain
-  ```
-4. Connect to FitNesse: http://localhost/
+## Quick Start
+1. Download release file: [fitnesse-bootstrap-4-1.1.0.jar](https://github.com/gun88/fitnesse-bootstrap-4/releases/download/v1.1.0/fitnesse-bootstrap-4-1.1.0.jar)
+2. Put `fitnesse-bootstrap-4-1.1.0.jar` in the `plugins` directory (or add it to the classpath)
+3. Run FitNesse
