@@ -7,7 +7,6 @@
 - [Build](build)
   - [Gradle](build#gradle)
   - [Maven](build#maven)
-  - [Production](build#production)
 - [Running](running)
   - [Standard Mode](running#standard-mode)
   - [Classpath Mode](running#classpath-mode)
