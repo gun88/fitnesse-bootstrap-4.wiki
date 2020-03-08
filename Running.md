@@ -7,7 +7,7 @@ could override Bootstrap 4 theme.
 2. If theme name different from `bootstrap-4` is provided via [configuration file](http://fitnesse.org/FitNesse.UserGuide.AdministeringFitNesse.ConfigurationFile) 
 (or VM option `-DTheme=...`), the Bootstrap 4 them won't be loaded.
 
-#### Standard mode
+### Standard mode
 Place `fitnesse-bootstrap-4-x.y.z.jar` into plugins directory and run/restart FitNesse.
 
 ### Classpath mode
